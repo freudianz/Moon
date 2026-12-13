@@ -1,8 +1,11 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:allowBackup="false"
         android:label="Moon"
+        android:icon="@drawable/moon_icon"
+        android:roundIcon="@drawable/moon_icon"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity
             android:name=".MainActivity"
